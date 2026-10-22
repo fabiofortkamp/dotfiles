@@ -16,3 +16,5 @@ fish/completions/fifc.fish
 /herdr/session.json
 /herdr/.plugins.lock
 /herdr/release-notes.json
+/herdr/herdr.sock.agent
+/herdr/session-snapshots
