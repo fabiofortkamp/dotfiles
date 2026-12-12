@@ -45,6 +45,8 @@
     ~/.config/gh: gh
     ~/.config/karabiner: karabiner
     ~/.config/herdr: herdr
+    ~/.config/herdr-app/settings.json: herdr-app/settings.json
+    ~/.config/herdr-app/keys.json: herdr-app/keys.json
     ~/.config/tmux/tmux.conf: tmux.conf
     ~/.config/mise/config.toml: mise-config.toml
     ~/.config/starship.toml: starship.toml
@@ -70,6 +72,14 @@
     - command: ./build_neovim.sh
       description: Building Neovim from source
       stdin: true
+      stdout: true
+      stderr: true
+
+    # Herdr.app (Brewfile cask) needs herdr-core, which has no Homebrew
+    # formula. Its installer puts herdr-core (and an `hc` symlink) in
+    # ~/.local/bin; after that `hc update` and the app keep it current.
+    - command: test -e "$HOME/.local/bin/herdr-core" || curl -fsSL https://releases.herdr.dev/core/install.sh | sh
+      description: Installing herdr-core for the Herdr desktop app (skipped if already present)
       stdout: true
       stderr: true
 

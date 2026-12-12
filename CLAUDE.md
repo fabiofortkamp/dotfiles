@@ -48,6 +48,7 @@ Primarily macOS, but also used on Linux — `dotbot-brew` bootstraps Homebrew un
 | `vscode/` | `~/Library/Application Support/Code/User/` | VS Code settings and snippets |
 | `cursor/` | `~/Library/Application Support/Cursor/User/` | Cursor settings |
 | `positron/` | `~/Library/Application Support/Positron/User/` | Positron settings |
+| `herdr-app/` | `~/.config/herdr-app/` (per file) | Herdr desktop app settings, keys, themes, layouts |
 
 ### Single-file configs live at the top level
 
@@ -70,6 +71,22 @@ Three single-file directories stay directories on purpose, and are symlinked who
   and writes `automatic_backups/` next to it.
 - `herdr/` — resolves `sounds/` and its plugin lock relative to the config directory,
   and writes logs, sockets and `session.json` there (all gitignored).
+
+### `herdr-app/` is linked file by file
+
+The Herdr desktop app (cask `herdr-app`, a separate program from the `herdr` TUI
+that does not read `herdr/config.toml`) keeps its config in `~/.config/herdr-app/`,
+but most of that folder belongs to Herdr: shipped mods, layouts and icons it updates,
+its own `AGENTS.md`, and state (`view.json`, `window.json`, `shared.json`, `data/`,
+`installed.json`, telemetry, a socket). So only personal files live in
+`herdr-app/` — `settings.json`, `keys.json`, and our own themes and layouts — each
+with its own line in `install.conf.yaml`; add a line when adding a theme or layout.
+Herdr writes `settings.json` (Settings UI, zoom) through the symlink, so per-file
+links are safe here, unlike `gh/` and `karabiner/`. Never commit copies of the
+shipped `main`/`terminals`/`win98` layouts — clone them under a new name.
+
+Herdr.app needs `herdr-core` (`hc`), which has no Homebrew formula;
+`install.conf.yaml` runs its official installer into `~/.local/bin` when missing.
 
 ## Key custom scripts (`bin/`)
 

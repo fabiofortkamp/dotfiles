@@ -1,5 +1,13 @@
 # Changelog
 
+## [Unreleased]
+
+### Herdr desktop app
+- Added the `herdr-app` cask and an install step for its `herdr-core` service
+  (no Homebrew formula; official installer into `~/.local/bin`, skipped if present).
+- Added `herdr-app/`, linked into `~/.config/herdr-app/` file by file, starting
+  with the app's default `settings.json` and `keys.json`.
+
 ## [1.0.0] - 2026-09-22
 
 ### Installation
