@@ -7,6 +7,9 @@
   (no Homebrew formula; official installer into `~/.local/bin`, skipped if present).
 - Added `herdr-app/`, linked into `~/.config/herdr-app/` file by file, starting
   with the app's default `settings.json` and `keys.json`.
+- Matched the app to Ghostty: a Catppuccin Frappé theme generated from Ghostty's
+  palette (mauve accent), VictorMono Nerd Font Mono at 18, and the TUI's
+  `~/.herdr/worktrees` directory.
 
 ## [1.0.0] - 2026-09-22
 

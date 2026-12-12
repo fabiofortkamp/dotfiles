@@ -47,6 +47,7 @@
     ~/.config/herdr: herdr
     ~/.config/herdr-app/settings.json: herdr-app/settings.json
     ~/.config/herdr-app/keys.json: herdr-app/keys.json
+    ~/.config/herdr-app/themes/catppuccin-frappe.json: herdr-app/themes/catppuccin-frappe.json
     ~/.config/tmux/tmux.conf: tmux.conf
     ~/.config/mise/config.toml: mise-config.toml
     ~/.config/starship.toml: starship.toml
