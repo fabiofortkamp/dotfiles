@@ -14,5 +14,6 @@
   "font_size": 18,
   "worktrees": {
     "directory": "~/.herdr/worktrees"
-  }
+  },
+  "musicboxTelemetry": false
 }

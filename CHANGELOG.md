@@ -14,6 +14,9 @@
   same letters (the app has no prefix mode), on top of its default Cmd shortcuts.
 - Added the Traveler gallery layout (RPG map, town sidebar, party cards) as a
   submodule pinned to reviewed commit `c238029`, initialised by `install`.
+- Opted out of Pixel HQ's music-box telemetry (`musicboxTelemetry: false`); Pixel HQ
+  itself is installed by hand on this Mac only, not tracked here. Its music box
+  writes `ctrl-shift-m` into `keys.json` on every load, so that binding is kept.
 
 ## [1.0.0] - 2026-09-22
 

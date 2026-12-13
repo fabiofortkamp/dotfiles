@@ -91,7 +91,8 @@ JavaScript with command and network access, so review the diff before bumping a
 pin. `install` inits them; `install.conf.yaml` links each layout, theme and mod
 folder. Traveler (`herdr-app/traveler`) is the only one; Pixel HQ was kept out on
 purpose because it rewrites its own files from GitHub and edits Claude/OpenCode
-config.
+config; it may be installed by hand on a machine, and `settings.json` carries
+`"musicboxTelemetry": false` for it (harmless where it is absent).
 
 Herdr.app needs `herdr-core` (`hc`), which has no Homebrew formula;
 `install.conf.yaml` runs its official installer into `~/.local/bin` when missing.
