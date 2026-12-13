@@ -48,6 +48,14 @@
     ~/.config/herdr-app/settings.json: herdr-app/settings.json
     ~/.config/herdr-app/keys.json: herdr-app/keys.json
     ~/.config/herdr-app/themes/catppuccin-frappe.json: herdr-app/themes/catppuccin-frappe.json
+    # Traveler gallery layout (submodule pinned to a reviewed commit).
+    ~/.config/herdr-app/layouts/traveler.json: herdr-app/traveler/layouts/traveler.json
+    ~/.config/herdr-app/themes/traveler-dusk.json: herdr-app/traveler/themes/traveler-dusk.json
+    ~/.config/herdr-app/mods/inbox: herdr-app/traveler/mods/inbox
+    ~/.config/herdr-app/mods/traveler-agents: herdr-app/traveler/mods/traveler-agents
+    ~/.config/herdr-app/mods/traveler-chrome: herdr-app/traveler/mods/traveler-chrome
+    ~/.config/herdr-app/mods/traveler-spaces: herdr-app/traveler/mods/traveler-spaces
+    ~/.config/herdr-app/mods/traveler-tabs: herdr-app/traveler/mods/traveler-tabs
     ~/.config/tmux/tmux.conf: tmux.conf
     ~/.config/mise/config.toml: mise-config.toml
     ~/.config/starship.toml: starship.toml

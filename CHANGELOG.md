@@ -12,6 +12,8 @@
   `~/.herdr/worktrees` directory.
 - Ported the TUI's `ctrl+a` prefix bindings to the app as Cmd+Ctrl chords with the
   same letters (the app has no prefix mode), on top of its default Cmd shortcuts.
+- Added the Traveler gallery layout (RPG map, town sidebar, party cards) as a
+  submodule pinned to reviewed commit `c238029`, initialised by `install`.
 
 ## [1.0.0] - 2026-09-22
 
