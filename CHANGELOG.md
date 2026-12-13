@@ -10,6 +10,8 @@
 - Matched the app to Ghostty: a Catppuccin Frappé theme generated from Ghostty's
   palette (mauve accent), VictorMono Nerd Font Mono at 18, and the TUI's
   `~/.herdr/worktrees` directory.
+- Ported the TUI's `ctrl+a` prefix bindings to the app as Cmd+Ctrl chords with the
+  same letters (the app has no prefix mode), on top of its default Cmd shortcuts.
 
 ## [1.0.0] - 2026-09-22
 
