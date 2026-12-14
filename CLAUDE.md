@@ -169,8 +169,10 @@ stale local plugin clone didn't have yet).
 ### `~/.local/bin` shadows Homebrew
 
 `config.fish` adds `$HOME/.local/bin` after Homebrew, and `fish_add_path` prepends, so
-`~/.local/bin` wins. It legitimately holds `nvim`, `mise`, `uv`, `zig` and the pipx/uv
-shims — but anything installed there silently overrides a brew formula.
+`~/.local/bin` wins. It legitimately holds `nvim` (from `build_neovim.sh`), `uv`,
+`herdr-core`/`hc` and the pipx/uv shims — but anything installed there silently overrides
+a brew formula. (`mise` comes from Homebrew, and the `zig` the Neovim build needs comes
+from mise, pinned in `mise-config.toml`.)
 
 A self-built LLVM 19 (+assertions) and a git-snapshot CMake 4 lived there until 2026-08-28,
 shadowing `clang`, `clang-format`, `cmake`, `ctest` and `cpack` system-wide. They were moved
