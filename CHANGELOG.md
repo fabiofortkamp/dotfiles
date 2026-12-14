@@ -2,6 +2,13 @@
 
 ## [Unreleased]
 
+### Installation
+- Fixed the Neovim source build, which now needs Zig 0.17.x for its bundled
+  libghostty-vt: Zig is pinned in `mise-config.toml`, `mise install` runs before
+  `build_neovim.sh`, and the build runs under `mise exec`.
+- `build_neovim.sh` sets `GIT_CEILING_DIRECTORIES` to the clone's `.deps/`, so
+  libghostty-vt's version check can't see Neovim's `nightly` tag and panic.
+
 ### Herdr desktop app
 - Added the `herdr-app` cask and an install step for its `herdr-core` service
   (no Homebrew formula; official installer into `~/.local/bin`, skipped if present).

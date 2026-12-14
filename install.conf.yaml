@@ -78,6 +78,17 @@
     ~/Library/Application Support/Positron/User/settings.json: positron/settings.json
 
 - shell:
+    - command: mise plugins update
+      description: Updating mise plugins (a stale cached plugin can carry a bug already fixed upstream)
+      stdout: true
+      stderr: true
+
+    # Must run before the Neovim build, which needs mise's zig.
+    - command: CPATH="$(brew --prefix)/include" LIBRARY_PATH="$(brew --prefix)/lib" mise install
+      description: Installing mise-managed tool versions (CPATH/LIBRARY_PATH so lua's native build finds Homebrew's readline)
+      stdout: true
+      stderr: true
+
     - command: ./build_neovim.sh
       description: Building Neovim from source
       stdin: true
@@ -89,16 +100,6 @@
     # ~/.local/bin; after that `hc update` and the app keep it current.
     - command: test -e "$HOME/.local/bin/herdr-core" || curl -fsSL https://releases.herdr.dev/core/install.sh | sh
       description: Installing herdr-core for the Herdr desktop app (skipped if already present)
-      stdout: true
-      stderr: true
-
-    - command: mise plugins update
-      description: Updating mise plugins (a stale cached plugin can carry a bug already fixed upstream)
-      stdout: true
-      stderr: true
-
-    - command: CPATH="$(brew --prefix)/include" LIBRARY_PATH="$(brew --prefix)/lib" mise install
-      description: Installing mise-managed tool versions (CPATH/LIBRARY_PATH so lua's native build finds Homebrew's readline)
       stdout: true
       stderr: true
 

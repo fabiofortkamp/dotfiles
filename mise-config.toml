@@ -7,3 +7,6 @@ lua = "5.1"
 node = "26.10.0"
 python = ["3.14", "3.13", "3.12", "3.11", "3.10"]
 uv = "0.12.17"
+# Neovim's source build compiles its bundled libghostty-vt with Zig, and
+# BUILD.md pins a minor version (0.17.x) -- bump this with Neovim's docs.
+zig = "0.17"
