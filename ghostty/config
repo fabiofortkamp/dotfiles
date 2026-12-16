@@ -3,6 +3,10 @@ font-size = 18
 
 keybind = cmd+r=reload_config
 
+# Left Option is Alt (shell/TUI bindings); right Option types accents
+# (e.g. right-Option-e, e = é). Unset defaults to true on U.S. layouts.
+macos-option-as-alt = left
+
 maximize = true
 
 theme = catppuccin-frappe
