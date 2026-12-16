@@ -97,6 +97,22 @@ config; it may be installed by hand on a machine, and `settings.json` carries
 Herdr.app needs `herdr-core` (`hc`), which has no Homebrew formula;
 `install.conf.yaml` runs its official installer into `~/.local/bin` when missing.
 
+### Rex server on the Mac Mini
+
+Rex (cask `rex-app`) is installed on every Mac. The Mac Mini (LocalHostName
+`sazed`) hosts the sessions the MacBook Pro, iPhone and iPad connect to.
+There is no launchd agent here on purpose: Rex.app runs its own bundled
+`Rex Server.app` on `~/Library/Application Support/rex/server.sock`, and a
+second server would collide on that socket (`rex server install` does not
+support macOS anyway). In a terminal, `rex` defaults to a different socket
+under `/tmp/run`, so point it at the app's server with
+`-S "unix://$HOME/Library/Application%20Support/rex/server.sock"`.
+
+Remote access goes through the server's own Tailscale node, a one-time
+manual step on the Mini (see README). Not yet verified: whether that
+setting survives a server restart, and whether the server starts at boot
+before anyone logs in.
+
 ## Key custom scripts (`bin/`)
 
 - **`tmux-sessionizer`** — fuzzy-find projects under `~/personal`, `~/dtu`, `~/polo`, `~/nvim-plugins`, `~/build` and create/switch tmux sessions. Bound to `Ctrl-S` in Fish.

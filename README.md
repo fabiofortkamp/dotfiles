@@ -72,3 +72,18 @@ See the [configuration](./mise-config.toml).
 My heuristic is that, if something is a programming language that I use to do my work, then
 it is managed by mise and not by homebrew. The tools that I use (or at least is trying to learn how to use)
 are listed in the configuration file linked above.
+
+### Rex terminal 🦖
+
+[Rex](https://www.superlogical.com/rex) is installed on every Mac. Rex.app runs its own
+server; the Mac Mini's server is shared over its own Tailscale node, so the MacBook Pro,
+iPhone and iPad can attach to the same sessions. With Rex.app running on the Mini, run once:
+
+```shell
+set -l mini "unix://$HOME/Library/Application%20Support/rex/server.sock"
+rex -S $mini server tailscale login   # sign the Rex node into the tailnet
+rex -S $mini server tailscale on      # serve the API over the tailnet
+rex -S $mini server tailscale pair    # show a QR code; scan it from the iPhone/iPad
+```
+
+Then add the Mini as a server in Rex on the MacBook Pro.
