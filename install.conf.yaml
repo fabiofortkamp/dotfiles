@@ -56,6 +56,7 @@
     ~/.config/herdr-app/mods/traveler-chrome: herdr-app/traveler/mods/traveler-chrome
     ~/.config/herdr-app/mods/traveler-spaces: herdr-app/traveler/mods/traveler-spaces
     ~/.config/herdr-app/mods/traveler-tabs: herdr-app/traveler/mods/traveler-tabs
+    ~/.config/rex/init.lua: rex/init.lua
     ~/.config/tmux/tmux.conf: tmux.conf
     ~/.config/mise/config.toml: mise-config.toml
     ~/.config/starship.toml: starship.toml
