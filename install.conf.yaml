@@ -104,6 +104,11 @@
       stdout: true
       stderr: true
 
+    - command: ./rex/set-font.sh
+      description: Setting Rex.app's terminal font (macOS only; Rex cannot set it from init.lua)
+      stdout: true
+      stderr: true
+
     - command: ./set-default-shell.sh
       description: Setting fish as the default shell
       stdin: true
