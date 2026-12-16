@@ -40,7 +40,7 @@ Primarily macOS, but also used on Linux — `dotbot-brew` bootstraps Homebrew un
 | Directory | Destination | Purpose |
 |-----------|-------------|---------|
 | `fish/` | `~/.config/fish/` | Fish shell config, aliases, PATH setup |
-| `nvim/` | `~/.config/nvim/` | Neovim — LazyVim-based, focused on Python/C++/MATLAB/Markdown |
+| `nvim/` | `~/.config/nvim/` | Neovim — LazyVim-based, focused on Python/C++/MATLAB/Markdown (plus F#) |
 | `ghostty/` | `~/.config/ghostty/` | Ghostty terminal config |
 | `git/` | `~/.config/git/` | Git config — has personal name/email, change before reusing |
 | `bin/` | `~/dotfiles/bin/` (on PATH) | Custom scripts |
@@ -122,6 +122,12 @@ Based on LazyVim. Plugin overrides live in `nvim/lua/plugins/`.
 Enabled LazyVim extras are listed in `nvim/lazyvim.json`: `lang.clangd` and
 `dap.core`. Both are needed — the clangd extra's nvim-dap block is `optional = true`, so
 without `dap.core` it silently installs no debugger.
+
+`lang.dotnet` adds F# (and C#): `fsautocomplete`, `fantomas`, `csharpier` and `netcoredbg`
+via Mason. Mason installs the first three with `dotnet tool install`, and fsautocomplete
+runs on .NET, so `dotnet` must be on `PATH` everywhere — that is why `mise-config.toml`
+pins it globally rather than leaving it to per-project `mise.toml` files.
+`DOTNET_CLI_TELEMETRY_OPTOUT` is set in `fish/config.fish`.
 
 For C++, `lsp.lua` picks the clangd binary at runtime: Xcode's `/usr/bin/clangd` on macOS,
 Mason's elsewhere. This is not cosmetic — an upstream clangd cannot parse Apple's SDK headers

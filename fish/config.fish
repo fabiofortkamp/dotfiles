@@ -80,6 +80,7 @@ if status is-interactive
     starship init fish | source
 
     set -gx EDITOR nvim
+    set -gx DOTNET_CLI_TELEMETRY_OPTOUT 1
 
     # C/C++ builds. Setting these globally means a project never has to remember
     # them: Ninja instead of make, ccache in front of the compiler, and

@@ -3,6 +3,7 @@ idiomatic_version_file = false
 experimental = true
 
 [tools]
+dotnet = "10"
 lua = "5.1"
 node = "26.10.0"
 python = ["3.14", "3.13", "3.12", "3.11", "3.10"]
