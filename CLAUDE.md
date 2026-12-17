@@ -95,6 +95,19 @@ purpose because it rewrites its own files from GitHub and edits Claude/OpenCode
 config; it may be installed by hand on a machine, and `settings.json` carries
 `"musicboxTelemetry": false` for it (harmless where it is absent).
 
+Traveler comes from a fork, `fabiofortkamp/herdr-traveler`, branch `dotfiles`,
+which carries our changes on top of upstream (`franky5440-afk/herdr-traveler`):
+a machine badge on each space's building and a space/machine line on each agent
+card, so the same folder name on two machines no longer looks the same. The pure
+helpers are in `machine.js`, copied into both `traveler-spaces` and
+`traveler-agents` (a mod cannot import outside its folder); `node --test test/`
+in the submodule checks them and that the copies match. To take upstream
+changes, add `upstream` as a remote in the submodule, review its diff, rebase
+`dotfiles` on it, push the fork and commit the new pin. `install` runs
+`git submodule sync` first, so existing clones follow the fork's URL. Herdr
+rewrites `layouts/traveler.json` through the symlink (key order, its own
+fields), which shows up as a dirty submodule; don't commit that by accident.
+
 Herdr.app needs `herdr-core` (`hc`), which has no Homebrew formula;
 `install.conf.yaml` runs its official installer into `~/.local/bin` when missing.
 

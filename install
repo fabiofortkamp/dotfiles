@@ -55,6 +55,7 @@ cd "${BASEDIR}"
 git -C "${DOTBOT_DIR}" submodule sync --quiet --recursive
 git submodule update --init --recursive "${DOTBOT_DIR}"
 git submodule update --init --recursive "dotbot-brew"
+git submodule sync --quiet "herdr-app/traveler"
 git submodule update --init "herdr-app/traveler"
 
 "${BASEDIR}/${DOTBOT_DIR}/${DOTBOT_BIN}" -d "${BASEDIR}" --plugin dotbot-brew -c "${CONFIG}" "${@}"

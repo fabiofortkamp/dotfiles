@@ -7,4 +7,5 @@
 	url = https://github.com/d12frosted/dotbot-brew.git
 [submodule "herdr-app/traveler"]
 	path = herdr-app/traveler
-	url = https://github.com/franky5440-afk/herdr-traveler
+	url = https://github.com/fabiofortkamp/herdr-traveler
+	branch = dotfiles
