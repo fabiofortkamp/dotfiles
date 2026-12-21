@@ -129,9 +129,11 @@ Fonts and themes are not set there: Rex reads them only from the app's
 Settings, stored in the `com.superlogical.rex` defaults.
 `rex/set-prefs.sh`, run by `install.conf.yaml`, writes those keys: the
 font to match Herdr.app (VictorMono Nerd Font Mono, 18 pt), with
-ligatures on, and the themes the Neovim Rex pair is matched to
-(`whitby-bay` dark, `silver-point-light` light, following the system,
-with the `blendTheme` interface style). Test it with
+ligatures on, and the themes matched to the Neovim Rex pair
+(`whitby-bay` dark, `coastal-linen` light, following the system, with
+the `blendTheme` interface style). Coastal Linen (`#faf6ee`) was picked
+in #4 for Rose Pine Dawn's background (`#faf4ed`); Rex's built-in themes
+and their colors are listed in `themes.json` inside `Rex.app`. Test it with
 `rex/test-set-prefs.sh`, which writes to a throwaway defaults domain
 (`REX_DEFAULTS_DOMAIN`) so the live settings are untouched. Rex picks
 them up on its next launch.

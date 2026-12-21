@@ -16,5 +16,5 @@ defaults write "$DOMAIN" Workspace.terminalFontPointSize -float 18
 defaults write "$DOMAIN" Workspace.terminalAllowsLigatures -bool true
 defaults write "$DOMAIN" Workspace.appearance -string "system"
 defaults write "$DOMAIN" Workspace.darkThemeID -string "whitby-bay"
-defaults write "$DOMAIN" Workspace.lightThemeID -string "silver-point-light"
+defaults write "$DOMAIN" Workspace.lightThemeID -string "coastal-linen"
 defaults write "$DOMAIN" Workspace.interfaceStyle -string "blendTheme"

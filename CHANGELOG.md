@@ -27,7 +27,7 @@
 
 ### Rex terminal
 - `./install` applies Rex's theme preferences (`whitby-bay` dark,
-  `silver-point-light` light, following the system, `blendTheme` interface
+  `coastal-linen` light, following the system, `blendTheme` interface
   style) next to its font. `rex/set-font.sh` is now `rex/set-prefs.sh`, and
   its test writes to a throwaway defaults domain instead of Rex's own.
 
