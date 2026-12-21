@@ -104,8 +104,8 @@
       stdout: true
       stderr: true
 
-    - command: ./rex/set-font.sh
-      description: Setting Rex.app's terminal font (macOS only; Rex cannot set it from init.lua)
+    - command: ./rex/set-prefs.sh
+      description: Setting Rex.app's terminal font and themes (macOS only; Rex cannot set them from init.lua)
       stdout: true
       stderr: true
 

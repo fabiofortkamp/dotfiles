@@ -75,9 +75,13 @@ are listed in the configuration file linked above.
 
 ### Rex terminal 🦖
 
-[Rex](https://www.superlogical.com/rex) is installed on every Mac. Rex.app runs its own
-server; the Mac Mini's server is shared over its own Tailscale node, so the MacBook Pro,
-iPhone and iPad can attach to the same sessions. With Rex.app running on the Mini, run once:
+[Rex](https://www.superlogical.com/rex) is installed on every Mac. `./install` runs
+`rex/set-prefs.sh` to set its terminal font and themes, which Rex keeps in macOS
+preferences rather than in `rex/init.lua`; Rex applies them on its next launch.
+
+Rex.app runs its own server; the Mac Mini's server is shared over its own Tailscale node,
+so the MacBook Pro, iPhone and iPad can attach to the same sessions. With Rex.app running
+on the Mini, run once:
 
 ```shell
 set -l mini "unix://$HOME/Library/Application%20Support/rex/server.sock"

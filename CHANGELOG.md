@@ -25,6 +25,12 @@
   itself is installed by hand on this Mac only, not tracked here. Its music box
   writes `ctrl-shift-m` into `keys.json` on every load, so that binding is kept.
 
+### Rex terminal
+- `./install` applies Rex's theme preferences (`whitby-bay` dark,
+  `silver-point-light` light, following the system, `blendTheme` interface
+  style) next to its font. `rex/set-font.sh` is now `rex/set-prefs.sh`, and
+  its test writes to a throwaway defaults domain instead of Rex's own.
+
 ## [1.0.0] - 2026-09-22
 
 ### Installation
