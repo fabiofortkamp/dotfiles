@@ -4,12 +4,13 @@
 -- Neovim detects 'background' itself (OSC 11 at startup, and again on each
 -- DEC 2031 theme notification). It stops for good once a script sets
 -- 'background', so never set it here, and pick a pair whose schemes don't set
--- it either: Tokyonight's don't, Catppuccin's flavours (catppuccin-latte, ...)
--- do, so a Catppuccin pair would switch at startup only.
+-- it either: Rose Pine's and Tokyonight's don't, Catppuccin's flavours
+-- (catppuccin-latte, ...) and Dracula do, so those would switch at startup
+-- only.
 local M = {}
 
 -- The Rex pair. Set it here and nowhere else.
-local pair = { dark = "tokyonight-storm", light = "tokyonight-day" }
+local pair = { dark = "rose-pine-moon", light = "rose-pine-dawn" }
 local fallback = "catppuccin-frappe"
 
 local function in_rex()

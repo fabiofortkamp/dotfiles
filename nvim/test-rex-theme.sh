@@ -31,10 +31,15 @@ scheme=vim.g.colors_name
 unpinned="(function(i) return not i.was_set or i.last_set_sid < 0 end)(vim.api.nvim_get_option_info2('background'))"
 check "outside Rex" "" dark "$scheme" "" catppuccin-frappe
 check "outside Rex, light" "" light "$scheme" "" catppuccin-frappe
-check "Rex, dark" rex dark "$scheme" "" tokyonight-storm
-check "Rex, light" rex light "$scheme" "" tokyonight-day
-check "Rex, flipped to light" rex dark "$scheme" "set background=light" tokyonight-day
-check "Rex, flipped to dark" rex light "$scheme" "set background=dark" tokyonight-storm
+# Rose Pine names every variant "rose-pine", so the pair's halves are told
+# apart by Normal's background.
+normal_bg="string.format('#%06x', vim.api.nvim_get_hl(0, { name = 'Normal' }).bg)"
+moon_bg="#232136"
+dawn_bg="#faf4ed"
+check "Rex, dark" rex dark "$normal_bg" "" "$moon_bg"
+check "Rex, light" rex light "$normal_bg" "" "$dawn_bg"
+check "Rex, flipped to light" rex dark "$normal_bg" "set background=light" "$dawn_bg"
+check "Rex, flipped to dark" rex light "$normal_bg" "set background=dark" "$moon_bg"
 check "Rex, background left to Neovim" rex "" "$unpinned" "" true
 NVIM_REX_PAIR="tokyonight-night,tokyonight-day" \
   check "Rex, NVIM_REX_PAIR, dark" rex dark "$scheme" "" tokyonight-night

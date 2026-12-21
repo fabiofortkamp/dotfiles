@@ -8,4 +8,6 @@ return {
       end,
     },
   },
+  -- Rose Pine, the Rex pair on trial (see config/rex_theme.lua)
+  { "rose-pine/neovim", name = "rose-pine", lazy = true },
 }

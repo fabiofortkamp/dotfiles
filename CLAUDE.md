@@ -171,8 +171,12 @@ Neovim runs on sazed under the Rex server) it is the dark or light half of the
 2031 theme notification; an `OptionSet` autocmd swaps the scheme. Never set
 `background` in the config (nor read macOS's appearance, wrong for remote
 devices): Neovim stops detecting once a script sets it. That includes the
-colorschemes themselves: Tokyonight's leave it alone, but every Catppuccin
-flavour sets it, so a Catppuccin pair would switch at startup only.
+colorschemes themselves: Rose Pine's and Tokyonight's leave it alone, but
+every Catppuccin flavour and Dracula set it, so such a pair would switch at
+startup only. The pair is Rose Pine (`rose-pine-moon`, `rose-pine-dawn`) on
+trial from #4, against Tokyonight (`tokyonight-storm`, `tokyonight-day`);
+Rose Pine names every variant `rose-pine`, so the test tells the halves
+apart by `Normal`'s background.
 `NVIM_REX_PAIR=dark,light`
 overrides the pair for one session, a stopgap for picking the pair (#4) that
 #5 removes. Test with `nvim/test-rex-theme.sh`, which boots this repo's config
