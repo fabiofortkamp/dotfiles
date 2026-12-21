@@ -163,6 +163,21 @@ before anyone logs in.
 
 Based on LazyVim. Plugin overrides live in `nvim/lua/plugins/`.
 
+The colorscheme comes from `nvim/lua/config/rex_theme.lua`. Outside Rex it is
+`catppuccin-frappe`. Inside Rex (`TERM_PROGRAM=rex`, true on every device, since
+Neovim runs on sazed under the Rex server) it is the dark or light half of the
+**Rex pair**, set only in that file, chosen from `background`. Neovim detects
+`background` itself, from Rex's OSC 11 answer at startup and again on each DEC
+2031 theme notification; an `OptionSet` autocmd swaps the scheme. Never set
+`background` in the config (nor read macOS's appearance, wrong for remote
+devices): Neovim stops detecting once a script sets it. That includes the
+colorschemes themselves: Tokyonight's leave it alone, but every Catppuccin
+flavour sets it, so a Catppuccin pair would switch at startup only.
+`NVIM_REX_PAIR=dark,light`
+overrides the pair for one session, a stopgap for picking the pair (#4) that
+#5 removes. Test with `nvim/test-rex-theme.sh`, which boots this repo's config
+headless.
+
 Enabled LazyVim extras are listed in `nvim/lazyvim.json`: `lang.clangd` and
 `dap.core`. Both are needed — the clangd extra's nvim-dap block is `optional = true`, so
 without `dap.core` it silently installs no debugger.

@@ -31,6 +31,12 @@
   style) next to its font. `rex/set-font.sh` is now `rex/set-prefs.sh`, and
   its test writes to a throwaway defaults domain instead of Rex's own.
 
+### Editor (Neovim)
+- Inside Rex, Neovim uses a light/dark colorscheme pair (a placeholder for
+  now) that follows the background Rex reports, live when Rex sends theme
+  notifications; elsewhere it stays on Catppuccin Frappe.
+  `NVIM_REX_PAIR=dark,light` overrides the pair for one session (temporary).
+
 ## [1.0.0] - 2026-09-22
 
 ### Installation

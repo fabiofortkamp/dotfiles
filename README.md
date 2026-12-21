@@ -91,3 +91,8 @@ rex -S $mini server tailscale pair    # show a QR code; scan it from the iPhone/
 ```
 
 Then add the Mini as a server in Rex on the MacBook Pro.
+
+Inside Rex, Neovim uses a light/dark pair of colorschemes (set in
+`nvim/lua/config/rex_theme.lua`) and follows the background Rex reports at startup, and
+live too if Rex sends theme-change notifications; elsewhere it stays on Catppuccin Frappe.
+Test with `nvim/test-rex-theme.sh`.
