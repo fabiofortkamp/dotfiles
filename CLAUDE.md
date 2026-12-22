@@ -131,9 +131,9 @@ Settings, stored in the `com.superlogical.rex` defaults.
 font to match Herdr.app (VictorMono Nerd Font Mono, 18 pt), with
 ligatures on, and the themes matched to the Neovim Rex pair
 (`whitby-bay` dark, `coastal-linen` light, following the system, with
-the `blendTheme` interface style), and both Option keys composing text
-(`composesText`, accents like Ghostty and Herdr.app) instead of sending
-Alt. Coastal Linen (`#faf6ee`) was picked
+the `blendTheme` interface style), and right Option as Alt
+(`rightActsAsAlt`), left Option typing accents, as in Ghostty and
+Herdr.app. Coastal Linen (`#faf6ee`) was picked
 in #4 for Rose Pine Dawn's background (`#faf4ed`); Rex's built-in themes
 and their colors are listed in `themes.json` inside `Rex.app`. Test it with
 `rex/test-set-prefs.sh`, which writes to a throwaway defaults domain
