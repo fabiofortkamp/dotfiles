@@ -9,7 +9,7 @@
   "terminal_cell_width": 1.0,
   "terminal_scroll_speed": 1.0,
   "minimum_contrast": 1.0,
-  "option_as_alt": "left",
+  "option_as_alt": "off",
   "theme": "catppuccin-frappe",
   "font": "VictorMono Nerd Font Mono",
   "font_size": 18,
